@@ -1,0 +1,80 @@
+area,region,rent_2016,rent_2021,rent_2026,n_2016,n_2021,n_2026,growth_5yr_pct,growth_10yr_pct,enough_data,metro_or_non_metro
+Alpine,Hume,250.0,390.0,498.0,87.0,74.0,56.0,27.7,99.2,True,Non-metro
+Ararat,Grampians,235.0,290.0,413.0,87.0,47.0,60.0,42.4,75.7,True,Non-metro
+Ballarat,Grampians,265.0,350.0,450.0,1132.0,995.0,994.0,28.6,69.8,True,Non-metro
+Banyule,North and West Metro,375.0,410.0,580.0,886.0,928.0,758.0,41.5,54.7,True,Metro
+Bass Coast,Gippsland,278.0,385.0,500.0,186.0,132.0,148.0,29.9,79.9,True,Non-metro
+Baw Baw,Gippsland,300.0,390.0,550.0,294.0,244.0,258.0,41.0,83.3,True,Non-metro
+Bayside,Southern Metro,515.0,550.0,760.0,686.0,681.0,542.0,38.2,47.6,True,Metro
+Benalla,Hume,240.0,350.0,490.0,93.0,87.0,95.0,40.0,104.2,True,Non-metro
+Boroondara,Eastern Metro,440.0,400.0,650.0,1578.0,1825.0,1051.0,62.5,47.7,True,Metro
+Brimbank,North and West Metro,330.0,360.0,500.0,1167.0,1026.0,825.0,38.9,51.5,True,Metro
+Buloke,Loddon Mallee,180.0,250.0,310.0,18.0,15.0,11.0,24.0,72.2,False,Non-metro
+Campaspe,Loddon Mallee,265.0,300.0,480.0,176.0,153.0,112.0,60.0,81.1,True,Non-metro
+Cardinia,Southern Metro,340.0,390.0,575.0,598.0,541.0,605.0,47.4,69.1,True,Metro
+Casey,Southern Metro,360.0,400.0,595.0,1560.0,1584.0,1775.0,48.8,65.3,True,Metro
+Central Goldfields,Loddon Mallee,225.0,290.0,400.0,91.0,43.0,45.0,37.9,77.8,True,Non-metro
+Colac-Otway,Barwon South West,280.0,340.0,485.0,140.0,100.0,79.0,42.6,73.2,True,Non-metro
+Corangamite,Barwon South West,230.0,285.0,380.0,80.0,35.0,54.0,33.3,65.2,True,Non-metro
+Darebin,North and West Metro,360.0,390.0,590.0,1453.0,1625.0,1082.0,51.3,63.9,True,Metro
+East Gippsland,Gippsland,280.0,330.0,470.0,310.0,230.0,273.0,42.4,67.9,True,Non-metro
+Frankston,Southern Metro,330.0,395.0,590.0,1051.0,882.0,737.0,49.4,78.8,True,Metro
+Gannawarra,Loddon Mallee,190.0,240.0,370.0,37.0,25.0,27.0,54.2,94.7,False,Non-metro
+Glen Eira,Southern Metro,400.0,400.0,640.0,1536.0,2197.0,1397.0,60.0,60.0,True,Metro
+Glenelg,Barwon South West,220.0,330.0,450.0,108.0,105.0,77.0,36.4,104.5,True,Non-metro
+Golden Plains,Grampians,345.0,450.0,470.0,39.0,44.0,42.0,4.4,36.2,True,Non-metro
+Greater Bendigo,Loddon Mallee,280.0,370.0,510.0,980.0,669.0,656.0,37.8,82.1,True,Non-metro
+Greater Dandenong,Southern Metro,325.0,350.0,550.0,1244.0,1110.0,852.0,57.1,69.2,True,Metro
+Greater Geelong,Barwon South West,320.0,410.0,530.0,1941.0,1804.0,1907.0,29.3,65.6,True,Non-metro
+Greater Shepparton,Hume,270.0,318.0,495.0,425.0,380.0,430.0,55.7,83.3,True,Non-metro
+Hepburn,Grampians,320.0,353.0,500.0,72.0,64.0,61.0,41.6,56.2,True,Non-metro
+Hindmarsh,Grampians,168.0,220.0,320.0,30.0,28.0,11.0,45.5,90.5,False,Non-metro
+Hobsons Bay,North and West Metro,370.0,400.0,590.0,661.0,650.0,474.0,47.5,59.5,True,Metro
+Horsham,Grampians,250.0,330.0,430.0,160.0,160.0,109.0,30.3,72.0,True,Non-metro
+Hume,North and West Metro,340.0,390.0,525.0,1088.0,1307.0,1629.0,34.6,54.4,True,Metro
+Indigo,Hume,280.0,350.0,500.0,53.0,60.0,33.0,42.9,78.6,True,Non-metro
+Kingston,Southern Metro,380.0,425.0,620.0,1084.0,1111.0,784.0,45.9,63.2,True,Metro
+Knox,Eastern Metro,380.0,420.0,630.0,814.0,718.0,531.0,50.0,65.8,True,Metro
+Latrobe,Gippsland,230.0,300.0,430.0,655.0,503.0,572.0,43.3,87.0,True,Non-metro
+Loddon,Loddon Mallee,185.0,215.0,,17.0,6.0,,,,False,Non-metro
+Macedon Ranges,Loddon Mallee,360.0,470.0,585.0,217.0,160.0,117.0,24.5,62.5,True,Non-metro
+Manningham,Eastern Metro,450.0,450.0,700.0,624.0,665.0,515.0,55.6,55.6,True,Metro
+Mansfield,Hume,280.0,390.0,580.0,59.0,51.0,49.0,48.7,107.1,True,Non-metro
+Maribyrnong,North and West Metro,370.0,365.0,585.0,1007.0,1371.0,878.0,60.3,58.1,True,Metro
+Maroondah,Eastern Metro,365.0,415.0,600.0,741.0,614.0,448.0,44.6,64.4,True,Metro
+Melbourne,North and West Metro,480.0,360.0,680.0,4117.0,8579.0,4948.0,88.9,41.7,True,Metro
+Melton,North and West Metro,340.0,380.0,480.0,962.0,1408.0,2151.0,26.3,41.2,True,Metro
+Merri-bek,North and West Metro,370.0,380.0,595.0,1828.0,2395.0,1434.0,56.6,60.8,True,Metro
+Mildura,Loddon Mallee,260.0,330.0,480.0,415.0,333.0,442.0,45.5,84.6,True,Non-metro
+Mitchell,Hume,300.0,380.0,470.0,217.0,236.0,341.0,23.7,56.7,True,Non-metro
+Moira,Hume,250.0,300.0,500.0,196.0,130.0,142.0,66.7,100.0,True,Non-metro
+Monash,Eastern Metro,410.0,420.0,670.0,1302.0,1691.0,954.0,59.5,63.4,True,Metro
+Moonee Valley,North and West Metro,380.0,370.0,575.0,1027.0,1209.0,820.0,55.4,51.3,True,Metro
+Moorabool,Grampians,310.0,390.0,500.0,130.0,158.0,142.0,28.2,61.3,True,Non-metro
+Mornington Peninsula,Southern Metro,355.0,470.0,650.0,1003.0,703.0,642.0,38.3,83.1,True,Metro
+Mount Alexander,Loddon Mallee,320.0,375.0,555.0,103.0,70.0,54.0,48.0,73.4,True,Non-metro
+Moyne,Barwon South West,280.0,380.0,470.0,58.0,22.0,27.0,23.7,67.9,False,Non-metro
+Murrindindi,Hume,273.0,350.0,440.0,70.0,62.0,33.0,25.7,61.2,True,Non-metro
+Nillumbik,North and West Metro,370.0,430.0,600.0,315.0,209.0,159.0,39.5,62.2,True,Metro
+Northern Grampians,Grampians,220.0,270.0,400.0,63.0,41.0,42.0,48.1,81.8,True,Non-metro
+Port Phillip,Southern Metro,430.0,400.0,650.0,2050.0,2138.0,1527.0,62.5,51.2,True,Metro
+Pyrenees,Grampians,240.0,300.0,400.0,19.0,14.0,12.0,33.3,66.7,False,Non-metro
+Queenscliffe,Barwon South West,295.0,400.0,580.0,11.0,8.0,7.0,45.0,96.6,False,Non-metro
+South Gippsland,Gippsland,245.0,330.0,440.0,145.0,100.0,83.0,33.3,79.6,True,Non-metro
+Southern Grampians,Barwon South West,220.0,280.0,390.0,106.0,79.0,42.0,39.3,77.3,True,Non-metro
+Stonnington,Southern Metro,430.0,400.0,650.0,1898.0,2496.0,1504.0,62.5,51.2,True,Metro
+Strathbogie,Hume,255.0,350.0,470.0,53.0,40.0,38.0,34.3,84.3,True,Non-metro
+Surf Coast,Barwon South West,418.0,550.0,600.0,248.0,204.0,275.0,9.1,43.5,True,Non-metro
+Swan Hill,Loddon Mallee,250.0,300.0,400.0,130.0,92.0,83.0,33.3,60.0,True,Non-metro
+Towong,Hume,220.0,283.0,438.0,23.0,18.0,12.0,54.8,99.1,False,Non-metro
+Wangaratta,Hume,253.0,350.0,460.0,180.0,143.0,147.0,31.4,81.8,True,Non-metro
+Warrnambool,Barwon South West,280.0,393.0,560.0,311.0,208.0,204.0,42.5,100.0,True,Non-metro
+Wellington,Gippsland,260.0,335.0,480.0,295.0,216.0,232.0,43.3,84.6,True,Non-metro
+West Wimmera,Grampians,,215.0,,,12.0,,,,False,Non-metro
+Whitehorse,Eastern Metro,400.0,410.0,650.0,1289.0,1579.0,1084.0,58.5,62.5,True,Metro
+Whittlesea,North and West Metro,340.0,380.0,540.0,1013.0,1085.0,1268.0,42.1,58.8,True,Metro
+Wodonga,Hume,280.0,380.0,540.0,399.0,276.0,309.0,42.1,92.9,True,Non-metro
+Wyndham,North and West Metro,340.0,370.0,490.0,1552.0,2465.0,2803.0,32.4,44.1,True,Metro
+Yarra,North and West Metro,460.0,425.0,660.0,1464.0,1946.0,1154.0,55.3,43.5,True,Metro
+Yarra Ranges,Eastern Metro,370.0,430.0,620.0,517.0,378.0,323.0,44.2,67.6,True,Metro
+Yarriambiack,Grampians,175.0,200.0,280.0,32.0,19.0,9.0,40.0,60.0,False,Non-metro

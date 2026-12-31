@@ -1,0 +1,207 @@
+suburb,region,property_type,rent,new_lettings,enough_data
+Docklands,Inner Melbourne,2 bedroom flat,800.0,1471,True
+Fitzroy,Inner Melbourne,2 bedroom flat,776.0,192,True
+CBD-St Kilda Rd,Inner Melbourne,2 bedroom flat,750.0,6461,True
+Port Melbourne,Inner Melbourne,2 bedroom flat,750.0,349,True
+South Melbourne,Inner Melbourne,2 bedroom flat,750.0,532,True
+Southbank,Inner Melbourne,2 bedroom flat,750.0,2353,True
+South Yarra,Inner Melbourne,2 bedroom flat,730.0,1247,True
+East Melbourne,Inner Melbourne,2 bedroom flat,725.0,176,True
+Collingwood-Abbotsford,Inner Melbourne,2 bedroom flat,720.0,663,True
+Carlton-Parkville,Inner Melbourne,2 bedroom flat,700.0,1195,True
+Fitzroy North-Clifton Hill,Inner Melbourne,2 bedroom flat,700.0,213,True
+Richmond-Burnley,Inner Melbourne,2 bedroom flat,700.0,751,True
+Brighton,Southern Melbourne,2 bedroom flat,690.0,268,True
+North Melbourne-West Melbourne,Inner Melbourne,2 bedroom flat,680.0,1314,True
+Hampton-Beaumaris,Southern Melbourne,2 bedroom flat,670.0,309,True
+Toorak,Inner Melbourne,2 bedroom flat,660.0,219,True
+Albert Park-Middle Park-West St Kilda,Inner Melbourne,2 bedroom flat,650.0,156,True
+Armadale,Inner Melbourne,2 bedroom flat,650.0,259,True
+Prahran-Windsor,Inner Melbourne,2 bedroom flat,650.0,623,True
+St Kilda,Inner Melbourne,2 bedroom flat,650.0,1035,True
+Glen Waverley-Mulgrave,Inner Eastern Melbourne,2 bedroom flat,650.0,255,True
+Brighton East,Southern Melbourne,2 bedroom flat,650.0,59,True
+Caulfield,Southern Melbourne,2 bedroom flat,650.0,1039,True
+Malvern,Southern Melbourne,2 bedroom flat,650.0,161,True
+East Brunswick,North Western Melbourne,2 bedroom flat,650.0,390,True
+Brunswick,North Western Melbourne,2 bedroom flat,643.0,688,True
+Elwood,Inner Melbourne,2 bedroom flat,640.0,577,True
+East Hawthorn,Inner Eastern Melbourne,2 bedroom flat,640.0,408,True
+Elsternwick,Southern Melbourne,2 bedroom flat,640.0,261,True
+Box Hill,Inner Eastern Melbourne,2 bedroom flat,630.0,1245,True
+Malvern East,Southern Melbourne,2 bedroom flat,630.0,326,True
+Hawthorn,Inner Eastern Melbourne,2 bedroom flat,625.0,605,True
+Bulleen-Templestowe-Doncaster,Inner Eastern Melbourne,2 bedroom flat,620.0,457,True
+Northcote,North Eastern Melbourne,2 bedroom flat,620.0,265,True
+Flemington-Kensington,Inner Melbourne,2 bedroom flat,610.0,893,True
+Camberwell-Glen Iris,Inner Eastern Melbourne,2 bedroom flat,610.0,509,True
+Carlton North,Inner Melbourne,2 bedroom flat,600.0,63,True
+Balwyn,Inner Eastern Melbourne,2 bedroom flat,600.0,239,True
+Burwood-Ashburton,Inner Eastern Melbourne,2 bedroom flat,600.0,166,True
+Clayton,Inner Eastern Melbourne,2 bedroom flat,600.0,773,True
+Kew,Inner Eastern Melbourne,2 bedroom flat,600.0,317,True
+Vermont-Forest Hill-Burwood East,Inner Eastern Melbourne,2 bedroom flat,600.0,177,True
+Bentleigh,Southern Melbourne,2 bedroom flat,600.0,585,True
+Carnegie,Southern Melbourne,2 bedroom flat,600.0,472,True
+Murrumbeena-Hughesdale,Southern Melbourne,2 bedroom flat,600.0,255,True
+Fairfield-Alphington,North Eastern Melbourne,2 bedroom flat,600.0,278,True
+Ivanhoe-Ivanhoe East,North Eastern Melbourne,2 bedroom flat,600.0,343,True
+East St Kilda,Inner Melbourne,2 bedroom flat,595.0,632,True
+Canterbury-Surrey Hills-Mont Albert,Inner Eastern Melbourne,2 bedroom flat,595.0,220,True
+Chadstone-Oakleigh,Inner Eastern Melbourne,2 bedroom flat,595.0,302,True
+Cheltenham,Southern Melbourne,2 bedroom flat,595.0,591,True
+Newport-Spotswood,Outer Western Melbourne,2 bedroom flat,595.0,225,True
+Doncaster East-Donvale,Inner Eastern Melbourne,2 bedroom flat,593.0,160,True
+Williamstown,Outer Western Melbourne,2 bedroom flat,588.0,122,True
+Blackburn,Inner Eastern Melbourne,2 bedroom flat,580.0,175,True
+Footscray,Outer Western Melbourne,2 bedroom flat,575.0,768,True
+Moonee Ponds-Ascot Vale,North Western Melbourne,2 bedroom flat,570.0,507,True
+Wantirna-Scoresby,Outer Eastern Melbourne,2 bedroom flat,570.0,76,True
+Mount Waverley,Inner Eastern Melbourne,2 bedroom flat,565.0,106,True
+Mentone-Parkdale-Mordialloc,Southern Melbourne,2 bedroom flat,560.0,377,True
+Aspendale-Chelsea-Carrum,Southern Melbourne,2 bedroom flat,550.0,348,True
+Keilor East-Avondale Heights,Outer Western Melbourne,2 bedroom flat,550.0,304,True
+Coburg-Pascoe Vale South,North Western Melbourne,2 bedroom flat,550.0,405,True
+West Brunswick,North Western Melbourne,2 bedroom flat,550.0,371,True
+Heidelberg-Heidelberg West,North Eastern Melbourne,2 bedroom flat,550.0,459,True
+Preston,North Eastern Melbourne,2 bedroom flat,550.0,507,True
+Thornbury,North Eastern Melbourne,2 bedroom flat,550.0,262,True
+Ferntree Gully,Outer Eastern Melbourne,2 bedroom flat,550.0,65,True
+Rowville,Outer Eastern Melbourne,2 bedroom flat,550.0,30,True
+Springvale,South Eastern Melbourne,2 bedroom flat,550.0,485,True
+Nunawading-Mitcham,Inner Eastern Melbourne,2 bedroom flat,540.0,204,True
+Ringwood,Outer Eastern Melbourne,2 bedroom flat,540.0,402,True
+Boronia,Outer Eastern Melbourne,2 bedroom flat,530.0,133,True
+Croydon-Lilydale,Outer Eastern Melbourne,2 bedroom flat,530.0,307,True
+Yarraville-Seddon,Outer Western Melbourne,2 bedroom flat,525.0,228,True
+Essendon,North Western Melbourne,2 bedroom flat,525.0,613,True
+Pascoe Vale-Coburg North,North Western Melbourne,2 bedroom flat,520.0,345,True
+Eltham-Research-Montmorency,North Eastern Melbourne,2 bedroom flat,520.0,91,True
+Reservoir,North Eastern Melbourne,2 bedroom flat,510.0,665,True
+West Footscray,Outer Western Melbourne,2 bedroom flat,500.0,365,True
+Oak Park-Glenroy-Fawkner,North Western Melbourne,2 bedroom flat,500.0,520,True
+Bundoora-Greensborough-Hurstbridge,North Eastern Melbourne,2 bedroom flat,500.0,361,True
+Bayswater,Outer Eastern Melbourne,2 bedroom flat,500.0,107,True
+Yarra Ranges,Outer Eastern Melbourne,2 bedroom flat,500.0,46,True
+Berwick,South Eastern Melbourne,2 bedroom flat,500.0,72,True
+Noble Park,South Eastern Melbourne,2 bedroom flat,500.0,359,True
+Dandenong North-Endeavour Hills,South Eastern Melbourne,2 bedroom flat,490.0,159,True
+Altona,Outer Western Melbourne,2 bedroom flat,480.0,445,True
+Gladstone Park-Tullamarine,North Western Melbourne,2 bedroom flat,480.0,95,True
+Narre Warren-Hampton Park,South Eastern Melbourne,2 bedroom flat,480.0,110,True
+Cranbourne,South Eastern Melbourne,2 bedroom flat,475.0,108,True
+Broadmeadows-Roxburgh Park,North Western Melbourne,2 bedroom flat,470.0,194,True
+Mill Park-Epping,North Eastern Melbourne,2 bedroom flat,470.0,207,True
+Dandenong,South Eastern Melbourne,2 bedroom flat,470.0,644,True
+Sydenham,Outer Western Melbourne,2 bedroom flat,460.0,93,True
+Thomastown-Lalor,North Eastern Melbourne,2 bedroom flat,460.0,195,True
+Whittlesea,North Eastern Melbourne,2 bedroom flat,460.0,52,True
+Pakenham,South Eastern Melbourne,2 bedroom flat,450.0,85,True
+Craigieburn,North Western Melbourne,2 bedroom flat,440.0,127,True
+Sunbury,North Western Melbourne,2 bedroom flat,440.0,103,True
+St Albans-Deer Park,Outer Western Melbourne,2 bedroom flat,430.0,295,True
+Sunshine,Outer Western Melbourne,2 bedroom flat,418.0,334,True
+Werribee-Hoppers Crossing,Outer Western Melbourne,2 bedroom flat,410.0,465,True
+Melton,Outer Western Melbourne,2 bedroom flat,375.0,87,True
+Toorak,Inner Melbourne,3 bedroom house,1350.0,30,True
+East Melbourne,Inner Melbourne,3 bedroom house,1300.0,19,False
+Albert Park-Middle Park-West St Kilda,Inner Melbourne,3 bedroom house,1200.0,71,True
+Malvern,Southern Melbourne,3 bedroom house,1200.0,43,True
+South Yarra,Inner Melbourne,3 bedroom house,1150.0,75,True
+Armadale,Inner Melbourne,3 bedroom house,1125.0,46,True
+Elwood,Inner Melbourne,3 bedroom house,1100.0,58,True
+Fitzroy,Inner Melbourne,3 bedroom house,1100.0,33,True
+East Hawthorn,Inner Eastern Melbourne,3 bedroom house,1100.0,32,True
+Brighton,Southern Melbourne,3 bedroom house,1100.0,89,True
+Prahran-Windsor,Inner Melbourne,3 bedroom house,1095.0,135,True
+South Melbourne,Inner Melbourne,3 bedroom house,1080.0,60,True
+Richmond-Burnley,Inner Melbourne,3 bedroom house,1050.0,180,True
+Fitzroy North-Clifton Hill,Inner Melbourne,3 bedroom house,1000.0,88,True
+Port Melbourne,Inner Melbourne,3 bedroom house,1000.0,151,True
+Carlton-Parkville,Inner Melbourne,3 bedroom house,990.0,49,True
+Hawthorn,Inner Eastern Melbourne,3 bedroom house,990.0,66,True
+Collingwood-Abbotsford,Inner Melbourne,3 bedroom house,965.0,40,True
+East St Kilda,Inner Melbourne,3 bedroom house,955.0,46,True
+Carlton North,Inner Melbourne,3 bedroom house,950.0,73,True
+St Kilda,Inner Melbourne,3 bedroom house,950.0,43,True
+Brighton East,Southern Melbourne,3 bedroom house,950.0,68,True
+Northcote,North Eastern Melbourne,3 bedroom house,920.0,125,True
+North Melbourne-West Melbourne,Inner Melbourne,3 bedroom house,900.0,60,True
+Kew,Inner Eastern Melbourne,3 bedroom house,900.0,91,True
+Caulfield,Southern Melbourne,3 bedroom house,900.0,109,True
+East Brunswick,North Western Melbourne,3 bedroom house,900.0,54,True
+Fairfield-Alphington,North Eastern Melbourne,3 bedroom house,900.0,61,True
+Camberwell-Glen Iris,Inner Eastern Melbourne,3 bedroom house,898.0,130,True
+Hampton-Beaumaris,Southern Melbourne,3 bedroom house,895.0,126,True
+Elsternwick,Southern Melbourne,3 bedroom house,850.0,35,True
+Brunswick,North Western Melbourne,3 bedroom house,850.0,162,True
+Thornbury,North Eastern Melbourne,3 bedroom house,810.0,87,True
+Canterbury-Surrey Hills-Mont Albert,Inner Eastern Melbourne,3 bedroom house,800.0,71,True
+Carnegie,Southern Melbourne,3 bedroom house,800.0,45,True
+Williamstown,Outer Western Melbourne,3 bedroom house,795.0,92,True
+West Brunswick,North Western Melbourne,3 bedroom house,790.0,54,True
+Flemington-Kensington,Inner Melbourne,3 bedroom house,785.0,123,True
+Bentleigh,Southern Melbourne,3 bedroom house,780.0,270,True
+Moonee Ponds-Ascot Vale,North Western Melbourne,3 bedroom house,780.0,181,True
+Ivanhoe-Ivanhoe East,North Eastern Melbourne,3 bedroom house,780.0,71,True
+Mentone-Parkdale-Mordialloc,Southern Melbourne,3 bedroom house,778.0,134,True
+Balwyn,Inner Eastern Melbourne,3 bedroom house,775.0,129,True
+Malvern East,Southern Melbourne,3 bedroom house,775.0,95,True
+Cheltenham,Southern Melbourne,3 bedroom house,750.0,265,True
+Coburg-Pascoe Vale South,North Western Melbourne,3 bedroom house,750.0,236,True
+Murrumbeena-Hughesdale,Southern Melbourne,3 bedroom house,748.0,62,True
+Yarraville-Seddon,Outer Western Melbourne,3 bedroom house,740.0,294,True
+Newport-Spotswood,Outer Western Melbourne,3 bedroom house,720.0,153,True
+Preston,North Eastern Melbourne,3 bedroom house,720.0,242,True
+Burwood-Ashburton,Inner Eastern Melbourne,3 bedroom house,700.0,164,True
+Doncaster East-Donvale,Inner Eastern Melbourne,3 bedroom house,700.0,153,True
+Bulleen-Templestowe-Doncaster,Inner Eastern Melbourne,3 bedroom house,695.0,263,True
+Aspendale-Chelsea-Carrum,Southern Melbourne,3 bedroom house,688.0,170,True
+Mount Waverley,Inner Eastern Melbourne,3 bedroom house,680.0,178,True
+Eltham-Research-Montmorency,North Eastern Melbourne,3 bedroom house,680.0,115,True
+Box Hill,Inner Eastern Melbourne,3 bedroom house,667.0,205,True
+Glen Waverley-Mulgrave,Inner Eastern Melbourne,3 bedroom house,660.0,469,True
+Nunawading-Mitcham,Inner Eastern Melbourne,3 bedroom house,660.0,164,True
+Blackburn,Inner Eastern Melbourne,3 bedroom house,650.0,194,True
+Chadstone-Oakleigh,Inner Eastern Melbourne,3 bedroom house,650.0,140,True
+Clayton,Inner Eastern Melbourne,3 bedroom house,650.0,158,True
+Vermont-Forest Hill-Burwood East,Inner Eastern Melbourne,3 bedroom house,650.0,255,True
+Footscray,Outer Western Melbourne,3 bedroom house,650.0,120,True
+Essendon,North Western Melbourne,3 bedroom house,650.0,244,True
+Pascoe Vale-Coburg North,North Western Melbourne,3 bedroom house,650.0,122,True
+Heidelberg-Heidelberg West,North Eastern Melbourne,3 bedroom house,650.0,198,True
+Croydon-Lilydale,Outer Eastern Melbourne,3 bedroom house,640.0,534,True
+Ringwood,Outer Eastern Melbourne,3 bedroom house,640.0,249,True
+Keilor,North Western Melbourne,3 bedroom house,630.0,14,False
+Rowville,Outer Eastern Melbourne,3 bedroom house,628.0,134,True
+Wantirna-Scoresby,Outer Eastern Melbourne,3 bedroom house,625.0,261,True
+Keilor East-Avondale Heights,Outer Western Melbourne,3 bedroom house,620.0,248,True
+Ferntree Gully,Outer Eastern Melbourne,3 bedroom house,613.0,188,True
+West Footscray,Outer Western Melbourne,3 bedroom house,610.0,240,True
+Springvale,South Eastern Melbourne,3 bedroom house,605.0,340,True
+Reservoir,North Eastern Melbourne,3 bedroom house,600.0,327,True
+Bayswater,Outer Eastern Melbourne,3 bedroom house,600.0,126,True
+Boronia,Outer Eastern Melbourne,3 bedroom house,600.0,161,True
+Yarra Ranges,Outer Eastern Melbourne,3 bedroom house,600.0,277,True
+Dandenong,South Eastern Melbourne,3 bedroom house,595.0,280,True
+Bundoora-Greensborough-Hurstbridge,North Eastern Melbourne,3 bedroom house,585.0,699,True
+Oak Park-Glenroy-Fawkner,North Western Melbourne,3 bedroom house,575.0,338,True
+Berwick,South Eastern Melbourne,3 bedroom house,570.0,758,True
+Noble Park,South Eastern Melbourne,3 bedroom house,570.0,220,True
+Gladstone Park-Tullamarine,North Western Melbourne,3 bedroom house,550.0,206,True
+Cranbourne,South Eastern Melbourne,3 bedroom house,550.0,1615,True
+Dandenong North-Endeavour Hills,South Eastern Melbourne,3 bedroom house,550.0,436,True
+Narre Warren-Hampton Park,South Eastern Melbourne,3 bedroom house,550.0,927,True
+Altona,Outer Western Melbourne,3 bedroom house,540.0,1229,True
+Mill Park-Epping,North Eastern Melbourne,3 bedroom house,540.0,784,True
+Pakenham,South Eastern Melbourne,3 bedroom house,540.0,818,True
+Thomastown-Lalor,North Eastern Melbourne,3 bedroom house,530.0,488,True
+Broadmeadows-Roxburgh Park,North Western Melbourne,3 bedroom house,520.0,720,True
+Whittlesea,North Eastern Melbourne,3 bedroom house,510.0,698,True
+Sunshine,Outer Western Melbourne,3 bedroom house,500.0,481,True
+Craigieburn,North Western Melbourne,3 bedroom house,500.0,1208,True
+Sunbury,North Western Melbourne,3 bedroom house,500.0,380,True
+St Albans-Deer Park,Outer Western Melbourne,3 bedroom house,482.0,612,True
+Sydenham,Outer Western Melbourne,3 bedroom house,480.0,1453,True
+Werribee-Hoppers Crossing,Outer Western Melbourne,3 bedroom house,460.0,3745,True
+Melton,Outer Western Melbourne,3 bedroom house,420.0,1384,True
